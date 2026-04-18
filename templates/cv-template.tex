@@ -1,0 +1,164 @@
+%-------------------------
+% Resume in Latex
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%
+% TEMPLATE INSTRUCTIONS FOR AI:
+% - Replace all {{PLACEHOLDERS}} with tailored content
+% - Add or remove \resumeSubheading and \resumeItem blocks as needed
+% - Only include sections/entries relevant to the target job
+% - Certifications block at the bottom: only include if relevant
+% - Do not alter any LaTeX commands, only the content inside them
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure ATS readability
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape {{FULL_NAME}}} \\ \vspace{1pt}
+    \small {{PHONE}} $|$
+    \href{mailto:{{EMAIL}}}{\underline{{{EMAIL}}}} $|$
+    \href{{{LINKEDIN_URL}}}{\underline{{{LINKEDIN_DISPLAY}}}} $|$
+    \small {{CITIZENSHIP_OR_VISA_STATUS}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    % Repeat \resumeSubheading block for each education entry
+    \resumeSubheading
+      {{{INSTITUTION_1}}}{{{INSTITUTION_1_LOCATION}}}
+      {{{DEGREE_1}}}{{{INSTITUTION_1_DATES}}}
+    \resumeSubheading
+      {{{INSTITUTION_2}}}{{{INSTITUTION_2_LOCATION}}}
+      {{{DEGREE_2}}}{{{INSTITUTION_2_DATES}}}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    % Repeat this block for each role. Order most relevant to the job first.
+    \resumeSubheading
+      {{{COMPANY_1}}}{{{COMPANY_1_DATES}}}
+      {{{ROLE_1_TITLE}}}{{{COMPANY_1_LOCATION}}}
+      \resumeItemListStart
+        \resumeItem{{{ROLE_1_BULLET_1}}}
+        \resumeItem{{{ROLE_1_BULLET_2}}}
+        \resumeItem{{{ROLE_1_BULLET_3}}}
+        \resumeItem{{{ROLE_1_BULLET_4}}}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {{{COMPANY_2}}}{{{COMPANY_2_DATES}}}
+      {{{ROLE_2_TITLE}}}{{{COMPANY_2_LOCATION}}}
+      \resumeItemListStart
+        \resumeItem{{{ROLE_2_BULLET_1}}}
+        \resumeItem{{{ROLE_2_BULLET_2}}}
+        \resumeItem{{{ROLE_2_BULLET_3}}}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {{{COMPANY_3}}}{{{COMPANY_3_DATES}}}
+      {{{ROLE_3_TITLE}}}{{{COMPANY_3_LOCATION}}}
+      \resumeItemListStart
+        \resumeItem{{{ROLE_3_BULLET_1}}}
+        \resumeItem{{{ROLE_3_BULLET_2}}}
+        \resumeItem{{{ROLE_3_BULLET_3}}}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+\resumeSubHeadingListStart
+  % Each item is a skill category and description. Tailor to match job requirements.
+  \resumeItem{{{SKILL_CATEGORY_1}}: {{SKILL_DESCRIPTION_1}}}
+  \resumeItem{{{SKILL_CATEGORY_2}}: {{SKILL_DESCRIPTION_2}}}
+  \resumeItem{{{SKILL_CATEGORY_3}}: {{SKILL_DESCRIPTION_3}}}
+\resumeSubHeadingListEnd
+
+% CERTIFICATIONS / LICENSES — only include entries relevant to the role
+\resumeSubHeadingListStart
+  \resumeItem{{{CERTIFICATION_1}}\hfill {{CERTIFICATION_1_STATUS}}}
+  \resumeItem{{{CERTIFICATION_2}}\hfill {{CERTIFICATION_2_STATUS}}}
+\resumeSubHeadingListEnd
+
+\end{document}
